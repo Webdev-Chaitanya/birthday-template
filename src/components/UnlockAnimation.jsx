@@ -23,7 +23,7 @@ export default function UnlockAnimation() {
             unlocking a beautiful surprise...
           </p>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold text-white leading-tight">
-            Happy Birthday Tanviii ❤️
+            Happy Birthday Snehalll ❤️
           </h1>
           <p className="mx-auto max-w-xs sm:max-w-sm lg:max-w-md text-xs sm:text-sm lg:text-base text-white/80 leading-relaxed">
             The moment has arrived — everything you were waiting for is now ready.

@@ -17,7 +17,7 @@ export default function BirthdayHero({ onNext, onBack, hasOpened }) {
             </p>
             <div className="space-y-3 sm:space-y-4">
               <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold leading-tight text-white">
-                Happy Birthday Tanviii ❤️
+                Happy Birthday Mauuuu ❤️
               </h1>
               {/* <p className="mx-auto max-w-xs sm:max-w-md lg:max-w-2xl text-sm sm:text-base lg:text-lg text-white/80 leading-relaxed">
                 The universe became prettier on this day because you were born ✨

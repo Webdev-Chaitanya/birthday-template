@@ -2,14 +2,18 @@ import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 
 const letter = [
-  'Dear Tanviii,',
+  'Dear Snehall(maauu),',
   'Today is all about celebrating your special day.',
-  'Honestly i dont know how u r going to react, but its been more than month we meet on JS. Aple small talks & one meet tell me so much about u. Between those days i get to know that u r very mature, smart, honest, genuine, understanding, little angry but soft hearted beautiful girl.',
-  'I love the way u focused in ur work, aswell tu tuji life enjoy he krtes that makes u differant from others. I really admire that quality in u.',
-  'So, on your birthday, I just wanted to remind you how amazing personality u have.❤️',
-  'May this year bring you countless reasons to smile, endless happiness, and everything u wat to achieve.',
-  'And hopefully… Thode ajun conversations & connect with me to feel u spacial. 😌❤️',
-  'Happiest Birthday to youuu, Tanviii.',
+  "It's been 105 days since we met, and from that day onwards, our beautiful journey began. I honestly never imagined how you would become such an important part of my life. 🥹❤️",
+  "Honestly, the time we spent together in Matheran was one of the best moments we've shared. 🌿❤️ It was that very day when I started liking you, mainly because of your nature, the way you talk, and the person you are. 🫶",
+  "During these days, I got to know you better. You're mature enough to handle every situation, but at the same time, you're my favourite cartoon, jichyasobat mala ayushyabhar rahaychay! 😂❤️",
+  "You're beautiful, both by heart and looks. Smart, honest, understanding, a little angry 😤, but somewhere I know you're extremely soft from inside. Sarvansamor ekdum hard show kartes, but actually tu khup soft-hearted ahes. 🥰 And you're so calm in your own way. ❤️",
+  "One important thing I really admire about you is that you enjoy your life the way you want. You don't try to be someone else, and that's what makes you so different from others. And the way you understand people, that quality is just insane! ❤️✨",
+  "We've had so many good and bad moments, and many more are yet to come, but one thing I always want to remain the same is our bond. And now finally, I get to call you my better half, my partner and my wife. 🥹💍❤️",
+  "So, on your birthday, I just wanted to remind you how amazing you are and what a beautiful personality you have. ❤️🫶",
+  "May this year bring you countless reasons to smile, endless happiness, and everything you wish to achieve. 🌸✨ And ho, jaldi majhya gharachi Lakshmi banun majhya ghari ye! 🤪🏡❤️🎂",
+  "Tere bare mein bolne ke liye aise 50 pages bhi kam padenge, but there are some special things I really wanted to share with you. 🥹❤️",
+  "Wishing you many, many happy returns of the day, maauuu (wife)! 🥳🎂😘❤️❤️",
   '— Chaitanya',
 ]
 

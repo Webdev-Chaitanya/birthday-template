@@ -12,7 +12,7 @@ import DateProposal from './components/DateProposal'
 import FinalConfession from './components/FinalConfession'
 import Fireworks from './components/Fireworks'
 
-const TARGET_DATE = new Date('2026-06-16T00:00:00')
+const TARGET_DATE = new Date('2027-01-03T00:00:00')
 
 function getTimeLeft(target) {
   const now = new Date()
@@ -424,7 +424,7 @@ export default function App() {
             >
               <div className="glass-card border-white/10 px-6 py-12 shadow-glow">
                 <p className="text-xs uppercase tracking-[0.35em] text-pink-200/80">
-                  Happy Birthday Tanviii ❤️
+                  Happy Birthday Maauuu ❤️
                 </p>
                 <h1 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-semibold text-white">
                   May your day glow with love, laughter, and magic.
