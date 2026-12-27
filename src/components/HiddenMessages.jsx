@@ -2,10 +2,10 @@ import { motion } from 'framer-motion'
 import { useMemo, useState } from 'react'
 
 const messages = [
-  'Your smile is really pretty. ❤️',
-  'You deserve all the happiness in the world. ✨',
-  'Thank you for being you. 🌸',
-  'You are the one i connect in very less span. ☕',
+  'Your smile is really pretty and when u bite ur leep to expess anger❤️',
+  'You deserve all the happiness in the world and i will complete all ur dreams ✨',
+  'Thank you for being you aswell being with me 🌸',
+  'You are the one i have share all my corners also want to whole life only with you. ☕',
   'I hope this birthday becomes unforgettable. 🎂',
 ]
 

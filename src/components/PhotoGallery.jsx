@@ -3,9 +3,12 @@ import { useEffect, useState } from 'react'
 import { FaChevronLeft, FaChevronRight } from 'react-icons/fa'
 
 const photoUrls = [
-  '/photos/WhatsApp Image 2026-05-24 at 11.41.40 PM (1).jpeg',
-  '/photos/WhatsApp Image 2026-05-24 at 11.41.40 PM.jpeg',
-  '/photos/WhatsApp Image 2026-05-24 at 11.42.30 PM.jpeg',
+  '/photos/IMG_1.jpeg',
+  '/photos/IMG_2.jpeg',
+  '/photos/IMG_3.jpeg',
+  '/photos/IMG_4.jpeg',
+  '/photos/IMG_5.jpeg',
+  '/photos/IMG_6.jpeg',
 ]
 
 export default function PhotoGallery({ onNext, onBack }) {
@@ -47,7 +50,7 @@ export default function PhotoGallery({ onNext, onBack }) {
             Our Beautiful Memories ✨
           </p>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-white">
-            Our one & only one moment.
+            Our lovely moment.
           </h2>
         </div>
 
@@ -60,7 +63,7 @@ export default function PhotoGallery({ onNext, onBack }) {
             key={photoUrls[active]}
             src={photoUrls[active]}
             alt={`Memory ${active + 1}`}
-            className="h-[240px] sm:h-[320px] lg:h-[400px] w-full rounded-xl sm:rounded-2xl lg:rounded-[28px] object-cover shadow-[0_30px_80px_rgba(0,0,0,0.35)]"
+            className="h-[240px] sm:h-[320px] lg:h-[450px] w-full rounded-xl sm:rounded-2xl lg:rounded-[28px] object-contain shadow-[0_30px_80px_rgba(0,0,0,0.35)]"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}

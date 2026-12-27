@@ -28,15 +28,15 @@ export default function FinalConfession({ answer, onNext, onBack }) {
             But while making it, I realized it was also my way of telling you that i feel genuinelly connected to you.
           </p>
           <p>
-            I know its been very short time since we met, but sometime one moment is enough to connect with someone & i feel that with you.
+            I know you're a wonderful person, and I know how much you love me. ❤️ In the same way, I want to make every effort to spend more and more quality time with you, make you feel special, and give you all the love and happiness you deserve. 🥰❤️
           </p>
           <p>
-            No pressure. No expectations. Just honesty.
+            Because you deserve nothing less than the best! 🫶😘
           </p>
           <p>
-            And regardless of your answer... I'm really grateful that we met.
+            On this very precious day i want to confess you that really i want to marry you will you be my forevever life partner ?
           </p>
-          <p className="text-lg sm:text-xl font-semibold text-pink-100 pt-2 sm:pt-4">Happy Birthday, Tanviii ❤️</p>
+          <p className="text-lg sm:text-xl font-semibold text-pink-100 pt-2 sm:pt-4">Happy Birthday, Snehall ❤️</p>
           <p className="text-xs sm:text-sm text-white/70">— Chaitanya</p>
         </div>
 

@@ -1,4 +1,4 @@
-# Tanviii Birthday Surprise
+# Snehal Birthday Surprise
 
 A personalized birthday wish website built with React, Vite, Tailwind CSS, Framer Motion, and Canvas Confetti.
 
