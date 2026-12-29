@@ -13,8 +13,8 @@ export default function DateProposal({ onAnswer, onNext, onBack, answer }) {
           <p className="text-xs sm:text-sm uppercase tracking-[0.3em] sm:tracking-[0.35em] text-pink-200/80">
             One last thing...
           </p>
-          <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-semibold text-white leading-tight">
-            If this website made you smile even a little, would you like to go for dinner with me any time? ☕❤️
+          <h2 className="text-lg sm:text-1xl lg:text-2xl xl:text-3xl font-semibold text-white leading-tight">
+            From endless cups of chai and late-night Maggi runs to traveling the entire world together — you're my favorite partner in crime. Let's make this adventure permanent. Will you marry me? ❤️
           </h2>
         </div>
 
